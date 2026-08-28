@@ -1,0 +1,110 @@
+{
+  "profile": {
+    "firstName": "Ada",
+    "lastName": "Lovelace",
+    "headline": "Principal Engineer at Analytical Engines",
+    "summary": "Mathematician and the first computer programmer. I build systems that compute at scale.",
+    "industryName": "Software Development",
+    "locationName": "London, England, United Kingdom",
+    "geoCountryName": "United Kingdom",
+    "location": { "basicLocation": { "countryCode": "gb" } },
+    "miniProfile": {
+      "firstName": "Ada",
+      "lastName": "Lovelace",
+      "occupation": "Principal Engineer at Analytical Engines",
+      "publicIdentifier": "ada-lovelace",
+      "entityUrn": "urn:li:fs_miniProfile:ACoAAABExample123",
+      "objectUrn": "urn:li:member:99887766",
+      "picture": {
+        "com.linkedin.common.VectorImage": {
+          "rootUrl": "https://media.licdn.com/dms/image/v2/profile/",
+          "artifacts": [
+            { "width": 100, "height": 100, "fileIdentifyingUrlPathSegment": "100_100/profile.jpg" },
+            { "width": 400, "height": 400, "fileIdentifyingUrlPathSegment": "400_400/profile.jpg" },
+            { "width": 800, "height": 800, "fileIdentifyingUrlPathSegment": "800_800/profile.jpg" }
+          ]
+        }
+      },
+      "backgroundImage": {
+        "com.linkedin.common.VectorImage": {
+          "rootUrl": "https://media.licdn.com/dms/image/v2/bg/",
+          "artifacts": [
+            { "width": 800, "height": 200, "fileIdentifyingUrlPathSegment": "800_200/bg.jpg" },
+            { "width": 1400, "height": 350, "fileIdentifyingUrlPathSegment": "1400_350/bg.jpg" }
+          ]
+        }
+      }
+    }
+  },
+  "positionView": {
+    "elements": [
+      {
+        "title": "Principal Engineer",
+        "companyName": "Analytical Engines",
+        "locationName": "London, United Kingdom",
+        "description": "Leading the general-purpose computation platform.",
+        "timePeriod": { "startDate": { "month": 6, "year": 2021 } },
+        "company": {
+          "industries": ["Software Development"],
+          "miniCompany": {
+            "name": "Analytical Engines",
+            "universalName": "analytical-engines",
+            "logo": {
+              "com.linkedin.common.VectorImage": {
+                "rootUrl": "https://media.licdn.com/dms/image/v2/company/",
+                "artifacts": [
+                  { "width": 200, "height": 200, "fileIdentifyingUrlPathSegment": "200_200/logo.png" }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "title": "Senior Software Engineer",
+        "companyName": "Difference Engine Co",
+        "locationName": "London, United Kingdom",
+        "description": "Built automated numerical-table generation.",
+        "timePeriod": {
+          "startDate": { "month": 1, "year": 2017 },
+          "endDate": { "month": 5, "year": 2021 }
+        },
+        "company": {
+          "miniCompany": {
+            "name": "Difference Engine Co",
+            "universalName": "difference-engine-co"
+          }
+        }
+      }
+    ]
+  },
+  "educationView": {
+    "elements": [
+      {
+        "schoolName": "University of London",
+        "degreeName": "BSc",
+        "fieldOfStudy": "Mathematics",
+        "description": "First-class honours.",
+        "timePeriod": { "startDate": { "year": 1832 }, "endDate": { "year": 1835 } },
+        "school": { "schoolName": "University of London" }
+      }
+    ]
+  },
+  "languageView": {
+    "elements": [
+      { "name": "English", "proficiency": "NATIVE_OR_BILINGUAL" },
+      { "name": "French", "proficiency": "PROFESSIONAL_WORKING" }
+    ]
+  },
+  "certificationView": {
+    "elements": [
+      {
+        "name": "Certified Analytical Programmer",
+        "authority": "Royal Society",
+        "licenseNumber": "RS-1843",
+        "url": "https://example.org/cert/rs-1843",
+        "timePeriod": { "startDate": { "month": 10, "year": 1843 } }
+      }
+    ]
+  }
+}

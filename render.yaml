@@ -1,0 +1,32 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+#
+# Secret values (LI_AT, JSESSIONID, LINKEDIN_EMAIL, LINKEDIN_PASSWORD, API_KEY,
+# PROXY_URL) use `sync: false`, so only the KEYS live in git — set the VALUES in
+# the Render dashboard. Nothing secret is ever committed.
+services:
+  - type: web
+    name: linkedin-profile-api
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      # Auth mode A — session cookies (takes precedence if set):
+      - key: LI_AT
+        sync: false
+      - key: JSESSIONID
+        sync: false
+      # Auth mode B — programmatic login (no browser):
+      - key: LINKEDIN_EMAIL
+        sync: false
+      - key: LINKEDIN_PASSWORD
+        sync: false
+      - key: API_KEY
+        sync: false
+      - key: PROXY_URL
+        sync: false
+      - key: CACHE_TTL
+        value: "3600"
